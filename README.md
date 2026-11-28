@@ -32,7 +32,7 @@ Here is what you will find inside the project folder:
 
 * **`main.py`** — The main script to run the application.
 * **`pol.txt`** — A customizable text file containing the color palette (character gradient) used to generate the ASCII art. You can edit this file to change how contrast and shading are rendered.
-* **`example.jpg`** — A sample image you can use to test the generator right away.
+* **`example_pic.jpg`** — A sample image you can use to test the generator right away.
 * **`example.txt`** — An example of the exported text-based ASCII art generated from the sample image.
 * Other project files whose purposes are self-explanatory by their names.
 
