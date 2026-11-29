@@ -21,7 +21,7 @@ To run this program, you will need **Python 3.x** and a few libraries for handli
 
 Install the dependencies with a single command in your terminal:
 ```bash
-pip install Pillow rich
+pip install Pillow rich opencv-python==4.10.0.84
 ```
 
 To get started, simply run `main.py`
